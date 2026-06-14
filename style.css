@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+h2{
+    color:#0077cc;
+}
+
+section:hover{
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+ul{
+    padding-left:20px;
+}
+
+p,li{
+    font-size:18px;
+}
